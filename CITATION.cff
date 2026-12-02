@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the paper below (preferred citation) and the upstream 1D diff-negf software."
+message: "If you use this software, please cite the paper below (preferred citation) and the upstream 1D diff-negf software. This research was conducted as part of the Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus)."
 title: "diff-negf 3D: differentiable three-dimensional finite-volume NEGF transport"
 type: software
 version: 1.0.0

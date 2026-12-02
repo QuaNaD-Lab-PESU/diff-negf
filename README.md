@@ -1,9 +1,12 @@
 # diff-negf 3D
 
+<sub>A project of the <a href="https://github.com/QuaNaD-Lab-PESU">Quantum and Nano Devices Laboratory (QuaNaD)</a>, PES University (EC-Campus), Bengaluru.</sub>
+
 Code and data for the paper **"Differentiable 3D Quantum Transport Beyond Potentials"**
 ([PDF](paper/diff-negf-3d-paper.pdf))
 by Eshwar R A (Department of Computer Science and Engineering, PES University, Bengaluru) and
 Shreyus Goutham Kumar (Department of Electronics and Communication Engineering, PES University, Bengaluru).
+This research was conducted as part of the Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus).
 
 This is a three-dimensional, finite-volume, effective-mass NEGF solver whose transmission T(E) can be
 differentiated exactly with respect to the things a device designer actually changes: the potential,
@@ -146,9 +149,15 @@ docs/                      method figure and its script, conventions, the origin
 verification/, surrogate/, inverse_design/, figures/, data/, figs/   upstream 1D study (see docs/README_1D.md)
 ```
 
+## Acknowledgement
+
+This research was conducted as part of the Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus). The 3D solver builds directly on QuaNaD's
+[diff-negf](https://github.com/QuaNaD-Lab-PESU/diff-negf) 1D code. If you use this code, please credit QuaNaD
+along with the authors (see [Citation](#citation)).
+
 ## The 1D code underneath
 
-This work extends [diff-negf](https://github.com/QuaNaD-Lab-PESU/diff-negf), a benchmark-validated
+This work extends QuaNaD's [diff-negf](https://github.com/QuaNaD-Lab-PESU/diff-negf), a benchmark-validated
 differentiable 1D NEGF solver with a neural-operator surrogate and an inverse-design protocol, by Shreyus
 Goutham Kumar. Its code, data and README are kept unchanged in this repository
 ([`docs/README_1D.md`](docs/README_1D.md)).
@@ -169,7 +178,7 @@ If you use this code, please cite the paper and the 1D software it builds on (se
   title   = {Differentiable 3D Quantum Transport Beyond Potentials},
   author  = {Eshwar R A and Goutham Kumar, Shreyus},
   year    = {2026},
-  note    = {Preprint},
+  note    = {Preprint. Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus)},
   url     = {https://github.com/eshwarRA/diff-negf-3d}
 }
 
@@ -190,5 +199,5 @@ before release.
 
 ## Contact
 
-Eshwar R A and Shreyus Goutham Kumar (shreyasgouatham@pes.edu), Quantum and Nano Devices (QuaNaD) Lab,
+Eshwar R A and Shreyus Goutham Kumar (shreyasgouatham@pes.edu), Quantum and Nano Devices Laboratory (QuaNaD),
 PES University. Issues and pull requests are welcome.

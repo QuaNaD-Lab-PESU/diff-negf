@@ -1,5 +1,7 @@
 # Reproducing "Differentiable 3D Quantum Transport Beyond Potentials"
 
+This research was conducted as part of the Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus).
+
 ## Environment
 `pip install -r requirements-3d.txt` (CPU only). All results use complex128. Runtimes below are for a small two-core machine.
 Memory experiments additionally use `MALLOC_MMAP_THRESHOLD_=131072` (set by the scripts' subprocess launcher).

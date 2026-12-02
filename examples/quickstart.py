@@ -1,4 +1,6 @@
-"""Quickstart: transmission of a 3D GaAs/AlGaAs-like wire and its gradient with respect to
+"""diff-negf 3D, Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus).
+
+Quickstart: transmission of a 3D GaAs/AlGaAs-like wire and its gradient with respect to
 the potential, the effective-mass field and the cell widths, in a few lines.
 
     python examples/quickstart.py

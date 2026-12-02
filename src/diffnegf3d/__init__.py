@@ -1,5 +1,7 @@
 """diffnegf3d: generalised 3D finite-volume effective-mass NEGF building blocks.
 
+Developed at the Quantum and Nano Devices Laboratory (QuaNaD), PES University (EC-Campus).
+
 Contents:
 
 * :class:`~diffnegf3d.mesh.CartesianFVMesh` -- nonuniform orthogonal cell-centred mesh.
