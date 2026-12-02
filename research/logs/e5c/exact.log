@@ -1,0 +1,22 @@
+exact_wire_seed100_v2: J=1.9362e-05 gray=0.013 T in [0.995,1.011] 411s
+exact_wire_seed101_v2: J=2.4637e-05 gray=0.013 T in [0.995,1.013] 514s
+exact_wire_seed102_v2: J=1.1528e-05 gray=0.013 T in [0.995,1.008] 522s
+exact_wire_seed103_v2: J=5.9641e-05 gray=0.014 T in [0.997,1.020] 536s
+exact_wire_seed104_v2: J=2.3799e-05 gray=0.013 T in [0.995,1.013] 524s
+exact_wire_seed105_v2: J=3.2759e-05 gray=0.012 T in [0.994,1.013] 526s
+exact_wire_seed106_v2: J=3.2504e-05 gray=0.014 T in [0.995,1.016] 530s
+exact_wire_seed107_v2: J=2.6264e-05 gray=0.019 T in [0.995,1.012] 539s
+exact_wire_seed108_v2: J=2.9507e-05 gray=0.015 T in [0.995,1.014] 535s
+exact_wire_seed109_v2: J=2.1017e-05 gray=0.010 T in [0.994,1.011] 542s
+exact_wire_seed110_v2: J=3.9259e-05 gray=0.016 T in [0.996,1.015] 538s
+exact_wire_seed111_v2: J=3.3347e-05 gray=0.016 T in [0.994,1.014] 518s
+exact_wire_seed112_v2: J=3.2533e-05 gray=0.013 T in [0.995,1.015] 513s
+exact_wire_seed113_v2: J=2.7514e-05 gray=0.008 T in [0.994,1.012] 504s
+exact_wire_seed114_v2: J=3.8584e-05 gray=0.013 T in [0.994,1.014] 257s
+exact_wire_seed115_v2: J=5.2570e-05 gray=0.009 T in [0.993,1.017] 240s
+# environment restart at ~07:05 UTC; runs for seeds 116-119 restarted from scratch
+exact_wire_seed116_v2: J=2.5377e-05 gray=0.015 T in [0.994,1.012] 253s
+exact_wire_seed117_v2: J=1.6849e-05 gray=0.009 T in [0.994,1.008] 259s
+exact_wire_seed118_v2: J=1.9694e-05 gray=0.019 T in [0.995,1.011] 249s
+exact_wire_seed119_v2: J=5.2817e-05 gray=0.016 T in [0.995,1.019] 240s
+DONE

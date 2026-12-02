@@ -1,35 +1,11 @@
-# --- run artifacts (regenerable; must not enter history) ---
-src/s6_cache.npz
-**/s6_cache.npz
-*.npy.tmp
-*.pyc
 __pycache__/
-.ipynb_checkpoints/
-
-# --- LaTeX build products (keep main.pdf, drop the rest) ---
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.spl
-
-# --- environment / editor / OS ---
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
 .venv/
 venv/
-env/
-.vscode/
-.idea/
+*.egg-info/
+.ipynb_checkpoints/
 .DS_Store
-Thumbs.db
-desktop.ini
-
-# --- OneDrive sync leftovers ---
-*.tmp
-~$*
+# local-only: unlicensed prototype
+research/prototype_3d/

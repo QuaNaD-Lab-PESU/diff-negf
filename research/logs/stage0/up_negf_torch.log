@@ -1,0 +1,7 @@
+max|T_torch - T_numpy| = 3.375077994860476e-14
+relative L2 error (autodiff vs finite-diff gradient) = 1.5256185422009467e-08
+sample: site 40  auto=-4.618838e+00  fd=-4.618838e+00
+
+real	0m15.244s
+user	0m15.029s
+sys	0m0.144s

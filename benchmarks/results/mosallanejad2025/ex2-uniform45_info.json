@@ -1,0 +1,72 @@
+{
+  "case": "ex2-uniform45",
+  "nx": 40,
+  "M": 2025,
+  "off_sector_coupling": 5.1371392033554655e-15,
+  "peaks": [
+    {
+      "sector": "y-even,z-even",
+      "E_peak_eV": 0.556665,
+      "T_peak": 1.0,
+      "HWHM_meV": 0.523
+    },
+    {
+      "sector": "y-even,z-odd",
+      "E_peak_eV": 0.81564,
+      "T_peak": 1.0,
+      "HWHM_meV": 0.464
+    },
+    {
+      "sector": "y-even,z-even",
+      "E_peak_eV": 1.230048459083324,
+      "T_peak": 1.002919629557666,
+      "HWHM_meV": -1000.0
+    },
+    {
+      "sector": "y-odd,z-even",
+      "E_peak_eV": 1.293773745883817,
+      "T_peak": 0.9999999999349041,
+      "HWHM_meV": -1000.0
+    },
+    {
+      "sector": "y-even,z-even",
+      "E_peak_eV": 1.29736787982007,
+      "T_peak": 1.0000642813624128,
+      "HWHM_meV": -1000.0
+    },
+    {
+      "sector": "y-odd,z-odd",
+      "E_peak_eV": 1.5555876904058241,
+      "T_peak": 0.9999999999056202,
+      "HWHM_meV": -1000.0
+    },
+    {
+      "sector": "y-even,z-odd",
+      "E_peak_eV": 1.5590751689731435,
+      "T_peak": 1.0000000644465203,
+      "HWHM_meV": -1000.0
+    },
+    {
+      "sector": "y-even,z-odd",
+      "E_peak_eV": 1.5590751936417875,
+      "T_peak": 1.0000000644910843,
+      "HWHM_meV": -1000.0
+    }
+  ],
+  "wall_s": 1443.4389929639992,
+  "metadata": {
+    "timestamp_utc": "2026-11-18T14:38:38.122314+00:00",
+    "git_commit": "82ba1d51905dd3e744afc7d5989b40ce890d2bb3",
+    "git_branch": "dev/3d-fv-rgf",
+    "git_dirty": true,
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "platform": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "command": "benchmarks/mosallanejad2025/transport.py --case ex2-uniform45",
+    "experiment": "mosallanejad2025_ex2-uniform45"
+  }
+}

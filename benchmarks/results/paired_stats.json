@@ -1,0 +1,80 @@
+{
+  "E6": {
+    "nomass_vs_exact": {
+      "n_pairs": 20,
+      "median_J_exact": 0.003022688397761707,
+      "median_J_other": 0.0029536135433280665,
+      "ratio_of_group_medians": 0.9771478745593524,
+      "median_paired_ratio": 1.018364631651327,
+      "median_paired_ratio_CI95": [
+        1.0084226453690404,
+        1.038946881961061
+      ],
+      "exact_better": 16,
+      "other_better": 4,
+      "wilcoxon_p": 0.00365447998046875,
+      "sign_test_p": 0.01181793212890625,
+      "mann_whitney_p_protocol": 0.8817307917391243,
+      "wilcoxon_p_holm": 0.00365447998046875,
+      "sign_test_p_holm": 0.01181793212890625
+    },
+    "nogeom_vs_exact": {
+      "n_pairs": 20,
+      "median_J_exact": 0.003022688397761707,
+      "median_J_other": 0.0057177219854251445,
+      "ratio_of_group_medians": 1.891601525866544,
+      "median_paired_ratio": 3.2622105645557933,
+      "median_paired_ratio_CI95": [
+        1.6938553293000997,
+        5.0271435112029765
+      ],
+      "exact_better": 20,
+      "other_better": 0,
+      "wilcoxon_p": 1.9073486328125e-06,
+      "sign_test_p": 1.9073486328125e-06,
+      "mann_whitney_p_protocol": 3.4994618575090576e-06,
+      "wilcoxon_p_holm": 5.7220458984375e-06,
+      "sign_test_p_holm": 5.7220458984375e-06
+    },
+    "potonly_vs_exact": {
+      "n_pairs": 20,
+      "median_J_exact": 0.003022688397761707,
+      "median_J_other": 0.005731056181781616,
+      "ratio_of_group_medians": 1.896012895681026,
+      "median_paired_ratio": 3.5208711426423203,
+      "median_paired_ratio_CI95": [
+        1.756693743987252,
+        5.164197711798437
+      ],
+      "exact_better": 20,
+      "other_better": 0,
+      "wilcoxon_p": 1.9073486328125e-06,
+      "sign_test_p": 1.9073486328125e-06,
+      "mann_whitney_p_protocol": 3.4994618575090576e-06,
+      "wilcoxon_p_holm": 5.7220458984375e-06,
+      "sign_test_p_holm": 5.7220458984375e-06
+    },
+    "fd_vs_exact": {
+      "n_pairs": 5,
+      "max_rel_diff_J": 6.084308217581363e-10
+    }
+  },
+  "E5c": {
+    "nomass_vs_exact": {
+      "n_pairs": 20,
+      "median_J_exact": 5.0912944204049795e-05,
+      "median_J_other": 4.0937171020855604e-05,
+      "ratio_of_group_medians": 0.8040621429549799,
+      "median_paired_ratio": 0.8379972629550648,
+      "median_paired_ratio_CI95": [
+        0.7028996964178585,
+        0.9714735050631285
+      ],
+      "exact_better": 5,
+      "other_better": 15,
+      "wilcoxon_p": 0.0758514404296875,
+      "sign_test_p": 0.04138946533203125,
+      "mann_whitney_p_protocol": 0.1635957256111319
+    }
+  }
+}

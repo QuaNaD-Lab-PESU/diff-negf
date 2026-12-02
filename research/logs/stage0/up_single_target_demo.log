@@ -1,0 +1,14 @@
+iter    0 data=6.213e-01 smooth=1.685e-04
+iter  150 data=2.917e-02 smooth=5.044e-03
+iter  300 data=1.925e-02 smooth=5.937e-03
+iter  450 data=1.630e-02 smooth=6.502e-03
+iter  600 data=1.491e-02 smooth=6.904e-03
+iter  749 data=1.412e-02 smooth=7.181e-03
+CONFIRM max|T_diff-T_classical| = 6.101e-14
+peak E=0.160 T=1.000 (target E0=0.160 A=0.97)
+barriers(local maxima in U): 2
+DONE
+
+real	0m18.374s
+user	0m32.472s
+sys	0m0.222s

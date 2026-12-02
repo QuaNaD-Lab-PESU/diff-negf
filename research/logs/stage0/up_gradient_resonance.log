@@ -1,0 +1,8 @@
+(i) flank E=E_res-gamma: |grad|max=4.98e-01  relL2=5.479e-08
+(ii) peak: relL2 vs FD(2e-4)=1.76e-07, FD(1e-4)=3.37e-07, Richardson=4.541e-07
+     eps-scaling check (roundoff signature): FD(1e-6)=4.2e-05, FD(1e-7)=4.0e-04 -> error ~ 1/eps: ratio 9.5 (expect ~10)
+(iii) directional: auto=5.8466469791e-04  FD-Richardson=5.8465925249e-04  rel err=9.314e-06
+
+real	0m2.130s
+user	0m2.047s
+sys	0m0.072s

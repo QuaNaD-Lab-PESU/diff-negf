@@ -1,0 +1,28 @@
+=== RESONANCE: success = |E_pk-0.160|<=7 meV AND T_pk>=0.9 ===
+  s0: Epk=0.160 Tpk=0.852 barriers=4 FAIL
+  s1: Epk=0.160 Tpk=0.802 barriers=4 FAIL
+  s2: Epk=0.160 Tpk=0.816 barriers=3 FAIL
+  s3: Epk=0.160 Tpk=0.847 barriers=2 FAIL
+  s4: Epk=0.160 Tpk=0.873 barriers=6 FAIL
+  -> resonance: success 0/5, MSE best/med/worst = 1.377e-02/1.399e-02/1.420e-02
+
+  s0: in-band<T>=0.725 out<T>=0.088 barriers=8 OK
+  s1: in-band<T>=0.729 out<T>=0.089 barriers=8 OK
+  s2: in-band<T>=0.727 out<T>=0.089 barriers=6 OK
+  s3: in-band<T>=0.727 out<T>=0.089 barriers=10 OK
+  s4: in-band<T>=0.726 out<T>=0.088 barriers=11 OK
+  -> passband: success 5/5, MSE best/med/worst = 2.049e-02/2.055e-02/2.062e-02
+
+  s0: T@notch=0.760 high-side<T>=0.949 barriers=2 FAIL
+  s1: T@notch=0.761 high-side<T>=0.947 barriers=2 FAIL
+  s2: T@notch=0.762 high-side<T>=0.946 barriers=2 FAIL
+  s3: T@notch=0.759 high-side<T>=0.949 barriers=2 FAIL
+  s4: T@notch=0.760 high-side<T>=0.949 barriers=2 FAIL
+  -> stopband: success 0/5, MSE best/med/worst = 5.112e-02/5.117e-02/5.123e-02
+
+resonance: max pairwise relative ||dU|| across seeds = 0.59
+stopband best seed 2: T@notch=0.762, T high-side mean=0.946, T low-side mean=0.694
+
+real	0m0.080s
+user	0m0.066s
+sys	0m0.012s

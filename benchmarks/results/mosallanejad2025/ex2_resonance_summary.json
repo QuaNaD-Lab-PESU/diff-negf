@@ -1,0 +1,17 @@
+{
+  "max_abs_shift_vs_dot_meV": 2.089221001835506,
+  "uncertainty_range_meV": [
+    11.826390492369176,
+    40.35913362700566
+  ],
+  "paper_minus_extrapolated_meV_sorted": [
+    -25.9,
+    -35.5,
+    -56.5,
+    -47.3,
+    -39.8,
+    -57.3,
+    -48.8
+  ],
+  "paper_between_meshA_and_meshD": true
+}

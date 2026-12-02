@@ -1,0 +1,19 @@
+1) single barrier: N=130, relL2=1.030e-08
+   double-barrier resonance: E_res=0.1063 eV, HWHM~18.12 meV, T_pk=1.0000
+2a) double barrier broad+cluster: N=140, relL2=2.661e-08
+2b) ON-resonance single energy: relL2(eps=1e-6)=4.247e-05, (eps=1e-7)=4.032e-04
+    |grad| max = 8.23e-04  (stiffness indicator)
+3) random seed 1: N=121, relL2=1.015e-08
+3) random seed 2: N=121, relL2=9.546e-09
+3) random seed 3: N=121, relL2=1.546e-08
+
+=== TABLE ===
+single barrier (broad)                 N= 130  E:40 broad         relL2=1.03e-08
+double barrier (broad + near-res.)     N= 140  E:28+12 cluster    relL2=2.66e-08
+double barrier (on-resonance $E$)      N= 140  E:1 at $E_{\mathrm{res}}$  relL2=4.25e-05
+random smooth (3 seeds, worst)         N= 121  E:40 broad         relL2=1.55e-08
+ALL < 1e-6: False
+
+real	0m57.657s
+user	0m57.236s
+sys	0m0.146s

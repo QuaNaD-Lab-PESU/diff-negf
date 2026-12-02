@@ -1,0 +1,23 @@
+{
+  "case": "ex1-uniform",
+  "nx": 40,
+  "M": 900,
+  "off_sector_coupling": 2.0925334529945746e-15,
+  "n_energies": 200,
+  "wall_s": 137.97941377200004,
+  "metadata": {
+    "timestamp_utc": "2026-11-18T13:15:34.001059+00:00",
+    "git_commit": "82ba1d51905dd3e744afc7d5989b40ce890d2bb3",
+    "git_branch": "dev/3d-fv-rgf",
+    "git_dirty": true,
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "platform": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "command": "benchmarks/mosallanejad2025/transport.py --case ex1-uniform",
+    "experiment": "mosallanejad2025_ex1-uniform"
+  }
+}
