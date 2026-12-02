@@ -1,0 +1,12 @@
+N sites = 151,  t0 = 56.865 eV
+max|T_negf - T_analytic| over full range = 1.887e-02
+max abs error for E<0.28 eV (tunnelling) = 1.887e-02
+  E=0.050  NEGF=3.61192e-02  analytic=4.11544e-02
+  E=0.150  NEGF=1.52247e-01  analytic=1.67244e-01
+  E=0.250  NEGF=3.32179e-01  analytic=3.50949e-01
+  E=0.349  NEGF=5.50012e-01  analytic=5.62024e-01
+  E=0.500  NEGF=8.26650e-01  analytic=8.22906e-01
+
+real	0m0.734s
+user	0m0.695s
+sys	0m0.008s

@@ -1,33 +1,61 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite both the software and the accompanying paper."
-title: "diff-negf: a benchmark-validated differentiable NEGF solver for inverse design of quantum transport"
-abstract: >-
-  An open, effective-mass one-dimensional coherent Non-Equilibrium Green's
-  Function solver validated against two closed-form benchmarks and cross-checked
-  against two algorithmically independent methods, together with a PyTorch
-  differentiable implementation whose gradients are audited against central
-  finite differences, a potential-to-transmission dataset with designated
-  out-of-family test splits, a Fourier Neural Operator surrogate benchmarked
-  against a parameter-matched multilayer perceptron, and an inverse-design
-  protocol in which every proposed design is re-simulated and graded by the
-  independently validated classical solver.
+message: "If you use this software, please cite the paper below (preferred citation) and the upstream 1D diff-negf software."
+title: "diff-negf 3D: differentiable three-dimensional finite-volume NEGF transport"
 type: software
 version: 1.0.0
-date-released: "2026-07-23"
-license: MIT
-repository-code: "https://github.com/QuaNaD-Lab-PESU/diff-negf"
+repository-code: "https://github.com/eshwarRA/diff-negf-3d"
+url: "https://github.com/eshwarRA/diff-negf-3d"
 authors:
+  - given-names: "Eshwar"
+    family-names: "R A"
+    email: "eshwarra5@gmail.com"
+    affiliation: "Department of Computer Science and Engineering, PES University, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0006-6891-1582"
   - given-names: "Shreyus"
     family-names: "Goutham Kumar"
-    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
-    orcid: "https://orcid.org/0000-0002-4713-5362"
     email: "shreyasgouatham@pes.edu"
-    affiliation: "Quantum and Nano Devices (QuaNaD) Lab, Department of Electronics and Communication Engineering, PES University - Electronic City Campus, Bengaluru, India"
+    affiliation: "Quantum and Nano Devices (QuaNaD) Lab, Department of Electronics and Communication Engineering, PES University, Bengaluru, India"
+    orcid: "https://orcid.org/0000-0002-4713-5362"
 keywords:
   - NEGF
   - quantum transport
+  - finite volume
+  - recursive Green's function
+  - adjoint method
   - automatic differentiation
   - inverse design
-  - Fourier neural operator
-  - differentiable physics
-  - nanoelectronics
+preferred-citation:
+  type: article
+  title: "Differentiable 3D Quantum Transport Beyond Potentials"
+  status: preprint
+  year: 2026
+  authors:
+    - given-names: "Eshwar"
+      family-names: "R A"
+      email: "eshwarra5@gmail.com"
+      affiliation: "Department of Computer Science and Engineering, PES University, Bengaluru, India"
+      orcid: "https://orcid.org/0009-0006-6891-1582"
+    - given-names: "Shreyus"
+      family-names: "Goutham Kumar"
+      email: "shreyasgouatham@pes.edu"
+      affiliation: "Department of Electronics and Communication Engineering, PES University, Bengaluru, India"
+      orcid: "https://orcid.org/0000-0002-4713-5362"
+  repository-code: "https://github.com/eshwarRA/diff-negf-3d"
+  keywords:
+    - differentiable quantum transport
+    - non-equilibrium Green's functions
+    - finite-volume method
+    - adjoint method
+    - inverse design
+  abstract: "A three-dimensional finite-volume effective-mass NEGF solver whose transmission is differentiated exactly with respect to potential, effective-mass fields and interface positions through hand-written adjoints of the recursive Green's function, with exact multichannel lead adjoints and segment checkpointing; demonstrated on inverse design of a Si/SiO2 mode filter and an AlGaAs core-shell resonant-tunnelling wire."
+references:
+  - type: software
+    title: "diff-negf: a benchmark-validated differentiable NEGF solver for inverse design of quantum transport"
+    authors:
+      - given-names: "Shreyus"
+        family-names: "Goutham Kumar"
+        orcid: "https://orcid.org/0000-0002-4713-5362"
+    version: 1.0.0
+    year: 2026
+    url: "https://github.com/QuaNaD-Lab-PESU/diff-negf"
+    repository-code: "https://github.com/QuaNaD-Lab-PESU/diff-negf"

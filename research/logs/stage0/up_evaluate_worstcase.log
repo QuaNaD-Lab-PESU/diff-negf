@@ -1,0 +1,11 @@
+FNO params=307,665  MLP(H=493) params=307,203
+split        | FNO maxabs | MLP maxabs | worst-rel device ||T||
+in-family    |   0.376    |   0.433    | 3.004 (mean T=0.2859)
+OOD-tall     |   0.633    |   0.695    | 0.059 (mean T=0.0037)
+OOD-narrow   |   0.303    |   0.356    | 6.492 (mean T=0.7838)
+OOD-4bump    |   0.586    |   0.626    | 0.081 (mean T=0.0051)
+figs/fig_fno.png regenerated from retrained weights
+
+real	0m2.008s
+user	0m1.922s
+sys	0m0.129s

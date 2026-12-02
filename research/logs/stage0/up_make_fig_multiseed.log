@@ -1,0 +1,6 @@
+flat-init resonance MSE=1.411e-02; passband best seed=1, stopband best=2
+figs/fig_sweep.png written
+
+real	0m0.631s
+user	0m0.585s
+sys	0m0.044s

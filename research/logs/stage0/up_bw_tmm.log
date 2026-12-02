@@ -1,0 +1,8 @@
+(a) Breit-Wigner: max |T_NEGF - T_BW| over 3 (GL,GR) cases = 2.220e-16
+(b) double barrier: max |T_NEGF - T_TMM| = 1.200e-10  (N=280, 900 energies)
+(b) random 3-bump: max |T_NEGF - T_TMM| = 5.241e-11  (N=241)
+saved verification_results.npz
+
+real	0m11.303s
+user	0m11.165s
+sys	0m0.020s

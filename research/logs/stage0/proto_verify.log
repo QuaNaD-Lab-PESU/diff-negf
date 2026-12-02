@@ -1,0 +1,46 @@
+
+[1] Hamiltonian Hermiticity and 1D reduction
+3D H-H^H: max_abs_error=0.000e+00, reference_scale=0.000e+00, PASS
+1D reduction: max_abs_error=0.000e+00, reference_scale=1.177e+00, PASS
+
+[2] Semi-infinite lead surface Green's function
+{
+  "sancho_iterations": 6,
+  "sancho_residual": 1.7207344148782337e-14,
+  "gamma_min_eigenvalue": 3.0813545870157586e-05,
+  "gamma_max_eigenvalue": 0.0012148634836058208,
+  "sigma_hermiticity_error": 0.0
+}
+1D analytic lead self-energy: max_abs_error=5.236e-07, reference_scale=5.687e-01, PASS
+
+[3] Dense NEGF versus recursive Green's function
+E=0.850 eV  T_RGF=7.051496166081e-09  T_dense=7.051496166081e-09
+E=1.000 eV  T_RGF=1.662987419844e-07  T_dense=1.662987419844e-07
+E=1.150 eV  T_RGF=6.195589096202e-01  T_dense=6.195589096202e-01
+E=1.300 eV  T_RGF=9.782150428831e-01  T_dense=9.782150428831e-01
+E=1.450 eV  T_RGF=9.894031875244e-01  T_dense=9.894031875244e-01
+dense/RGF transmission: max_abs_error=3.886e-15, reference_scale=0.000e+00, PASS
+
+[4] Custom adjoint versus PyTorch autograd and dense reference
+T_auto   = [5.29150380e-08 2.27743352e-06 7.14082105e-01 9.53380475e-01]
+T_custom = [5.29150380e-08 2.27743352e-06 7.14082105e-01 9.53380475e-01]
+T_dense  = [5.29150380e-08 2.27743352e-06 7.14082105e-01 9.53380475e-01]
+transmission custom/autograd: max_abs_error=0.000e+00, reference_scale=9.534e-01, PASS
+transmission dense/autograd: max_abs_error=8.882e-16, reference_scale=9.534e-01, PASS
+gradient custom/autograd: max_abs_error=2.220e-16, reference_scale=7.220e-01, PASS
+gradient dense/autograd: max_abs_error=1.110e-15, reference_scale=7.220e-01, PASS
+directional derivative: adjoint=-1.547120867565e-01, FD=-1.547120867404e-01
+directional gradient: max_abs_error=1.609e-11, reference_scale=1.547e-01, PASS
+
+[5] Small inverse-design smoke test (custom adjoint)
+step=00 loss=6.91053224e-03
+step=10 loss=3.13583957e-03
+step=20 loss=1.03223299e-03
+step=30 loss=2.24181456e-04
+inverse-design loss: initial=6.91053224e-03, final=2.24181456e-04
+
+ALL REQUESTED CHECKS PASSED
+
+real	0m4.857s
+user	0m4.579s
+sys	0m0.191s

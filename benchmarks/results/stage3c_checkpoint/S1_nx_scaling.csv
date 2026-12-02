@@ -1,0 +1,17 @@
+nx,M,NE,method,checkpoint,peak_rss_increase_MiB,median_fwd_bwd_s,backward_solves,recomputed_states,max_live_states
+32,256,1,autograd,None,230.0,0.5598,-1,-1,-1
+32,256,1,reverse,None,96.38,0.5453,32,0,31
+32,256,1,reverse,sqrt,56.3,0.5684,57,25,11
+32,256,1,sensitivity,None,96.84,0.4751,-1,-1,-1
+64,256,1,autograd,None,455.93,0.9756,-1,-1,-1
+64,256,1,reverse,None,163.47,0.8234,64,0,63
+64,256,1,reverse,sqrt,68.08,1.1108,119,55,15
+64,256,1,sensitivity,None,163.94,0.9791,-1,-1,-1
+128,256,1,autograd,None,910.46,4.5438,-1,-1,-1
+128,256,1,reverse,None,295.77,2.1223,128,0,127
+128,256,1,reverse,sqrt,86.15,2.3513,243,115,22
+128,256,1,sensitivity,None,296.5,1.969,-1,-1,-1
+256,256,1,autograd,None,1821.09,15.189,-1,-1,-1
+256,256,1,reverse,None,562.91,3.7591,256,0,255
+256,256,1,reverse,sqrt,114.01,4.4565,495,239,31
+256,256,1,sensitivity,None,563.13,3.6439,-1,-1,-1

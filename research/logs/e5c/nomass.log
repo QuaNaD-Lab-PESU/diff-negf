@@ -1,0 +1,22 @@
+nomass_wire_seed100_v2: J=1.8438e-05 gray=0.007 T in [0.995,1.010] 402s
+nomass_wire_seed101_v2: J=4.5401e-05 gray=0.007 T in [0.993,1.016] 503s
+nomass_wire_seed102_v2: J=1.2434e-05 gray=0.006 T in [0.997,1.010] 509s
+nomass_wire_seed103_v2: J=4.8068e-05 gray=0.006 T in [0.995,1.017] 521s
+nomass_wire_seed104_v2: J=1.5521e-05 gray=0.010 T in [0.996,1.011] 512s
+nomass_wire_seed105_v2: J=2.7324e-05 gray=0.008 T in [0.995,1.013] 508s
+nomass_wire_seed106_v2: J=3.1225e-05 gray=0.006 T in [0.994,1.014] 508s
+nomass_wire_seed107_v2: J=2.9848e-05 gray=0.009 T in [0.994,1.013] 526s
+nomass_wire_seed108_v2: J=3.6606e-05 gray=0.009 T in [0.994,1.014] 520s
+nomass_wire_seed109_v2: J=2.0173e-05 gray=0.005 T in [0.995,1.011] 521s
+nomass_wire_seed110_v2: J=3.6917e-05 gray=0.010 T in [0.996,1.015] 519s
+nomass_wire_seed111_v2: J=4.1340e-05 gray=0.008 T in [0.992,1.013] 507s
+nomass_wire_seed112_v2: J=2.3206e-05 gray=0.011 T in [0.995,1.011] 492s
+nomass_wire_seed113_v2: J=3.3196e-05 gray=0.002 T in [0.999,1.016] 512s
+nomass_wire_seed114_v2: J=3.1797e-05 gray=0.006 T in [0.996,1.014] 353s
+nomass_wire_seed115_v2: J=4.2476e-05 gray=0.007 T in [0.995,1.017] 234s
+# environment restart at ~07:05 UTC; runs for seeds 116-119 restarted from scratch
+nomass_wire_seed116_v2: J=2.4518e-05 gray=0.008 T in [0.995,1.012] 246s
+nomass_wire_seed117_v2: J=2.4264e-05 gray=0.008 T in [0.994,1.007] 251s
+nomass_wire_seed118_v2: J=2.5186e-05 gray=0.009 T in [0.994,1.012] 243s
+nomass_wire_seed119_v2: J=4.9111e-05 gray=0.009 T in [0.995,1.017] 232s
+DONE

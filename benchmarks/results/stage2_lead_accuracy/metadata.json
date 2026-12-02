@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-11-18T09:33:07.909972+00:00",
+  "git_commit": "82ba1d51905dd3e744afc7d5989b40ce890d2bb3",
+  "git_branch": "dev/3d-fv-rgf",
+  "git_dirty": true,
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "platform": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "command": "benchmarks/stage2_lead_accuracy.py",
+  "experiment": "stage2_lead_accuracy",
+  "energies": [
+    0.05,
+    0.8636363636363636,
+    1.6772727272727272,
+    2.4909090909090907,
+    3.3045454545454542,
+    4.118181818181818,
+    4.931818181818182,
+    5.745454545454545,
+    6.559090909090909,
+    7.372727272727272,
+    8.186363636363637,
+    9.0
+  ]
+}
